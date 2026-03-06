@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.4;
+  color: #e5ecff;
+  background:
+    radial-gradient(circle at 10% -20%, rgba(63, 166, 255, 0.2), transparent 45%),
+    radial-gradient(circle at 85% 0%, rgba(58, 255, 178, 0.2), transparent 40%),
+    #060a16;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+select,
+input {
+  font-family: inherit;
+}
